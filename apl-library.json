@@ -1,20 +1,20 @@
 {
-  "name": "blingfire",
-  "package": "blingfire",
-  "version": "1.0.0",
-  "title": "مكتبة blingfire — مكتبة blingfire للغة APL للغة APL",
-  "description": "مكتبة blingfire للغة APL. كلمات عربية للغة APL تلف حزمة blingfire.",
-  "entry": "blingfire_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "blingfire"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "blingfire"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-blingfire"
+ "name": "blingfire",
+ "package": "blingfire",
+ "version": "1.0.0",
+ "title": "مكتبة blingfire للغة APL",
+ "description": "مكتبة blingfire للغة APL. كلمات عربية للغة APL تلف حزمة blingfire.",
+ "entry": "blingfire_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "blingfire"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "blingfire"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-blingfire"
 }
